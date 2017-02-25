@@ -50,3 +50,4 @@ Example: `monitors add server_join`
 | remove        | Removes a monitor.                     | monitors remove <monitor> | monitors remove server_join | None|
 | list          | Lists the monitors that have been set. | monitors list             | monitors list               | -   |
 | set           | Sets the monitor channel to the current channel.| monitors set | monitors set | set_channel, channel |
+| set_global    | Sets the global monitor channel.       | monitors set_global       | monitors set_global         | None|
