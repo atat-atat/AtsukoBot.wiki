@@ -1,4 +1,3 @@
-# Monitors
 The 'Monitors' functionality allows the user to monitor specific events, such as when the bot joins a new server, or if the bot encounters an error. Essentially, this is a Discord bot console log, as opposed to only being able to view this specific information via the console window. This can be quiet useful for monitoring various information regarding members, servers, or the bot itself.
 
 ##Disclaimers
